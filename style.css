@@ -1,0 +1,58 @@
+h1{
+    background-color: black;
+    color: yellow;
+    /* font properties*/ 
+    font-size: 100px;
+    font-family: Arial, Helvetica, sans-serif;/*fallback mechanism*/
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 0;
+}
+p{
+    /* Text properties*/
+    line-height: 50px;
+    word-spacing: 10px;
+    letter-spacing: 20px;
+    margin-top: 0;
+    background-color: violet;
+    color: white;
+    text-decoration: underline;
+    /* text-decoration-line: line-through; */
+    /* text-decoration-color: red; */
+    /* text-decoration-style : dotted; */
+    /* short hand for text decoration */
+    text-decoration: overline blue dashed 10px;
+    background-image: url(download.png );
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+*{
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
